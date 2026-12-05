@@ -1,0 +1,24 @@
+# Local environment settings and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE workspace files
+.vscode/
+.idea/
+
+# Dependency folders
+node_modules/
+vendor/
+
+# Build output and temporary files
+dist/
+build/
+coverage/
+*.tmp
+*.log
