@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f3ed" />
+    <meta name="description" content="A simple guide to choosing and using Bikebox at home." />
+    <title>How it works — Bikebox</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-authenticated="false">
+    <header class="site-header" id="top">
+      <a class="brand" href="index.html" aria-label="Bikebox home"><span class="brand-mark" aria-hidden="true">b.</span> bikebox</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <div class="nav-primary-links"><a href="why-bikebox.html">Why Bikebox</a><a href="how-it-works.html" aria-current="page">How it works</a><a href="about.html">About</a></div>
+        <div class="nav-actions nav-guest" aria-label="Account"><button class="icon-button search-toggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="site-search" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.5 15.5 4.2 4.2"/></svg></button><a class="signup-link" href="index.html#get-started">Login/Signup</a></div>
+        <div class="nav-actions nav-member" aria-label="Your account"><button class="icon-button search-toggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="site-search" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.5 15.5 4.2 4.2"/></svg></button><button class="icon-button notification-button" type="button" aria-label="Notifications" title="Notifications"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span class="notification-dot" aria-hidden="true"></span></button><button class="icon-button profile-button" type="button" aria-label="Profile" title="Profile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-3.5 3-5.5 7-5.5s6.5 2 7 5.5"/></svg></button></div>
+      </nav>
+      <form class="site-search" id="site-search" role="search" hidden><label class="visually-hidden" for="site-search-input">Search Bikebox pages</label><input id="site-search-input" name="q" type="search" placeholder="Search Bikebox pages" autocomplete="off"/><button type="submit" aria-label="Submit search">Search</button><p class="search-message" aria-live="polite"></p></form>
+    </header>
+    <main>
+      <section class="page-hero page-hero-how"><p class="eyebrow">Three steps. Back to riding.</p><h1>How it <span>works.</span></h1><p>A straightforward way to plan a better place for your bike at home.</p></section>
+      <section class="page-content section-pad">
+        <div class="page-intro"><p class="eyebrow">Start with your space</p><h2>From hallway<br />to <span>ride-ready.</span></h2><p>Every home and every bike is a little different. Start by thinking about where your bike lives now, what you ride, and what you want close at hand.</p></div>
+        <ol class="process-list">
+          <li><span class="process-number">01</span><div><p class="eyebrow">Take a quick look around</p><h2>Choose your space</h2><p>Measure the area where you would like your Bikebox to go. Think about doorways, corners, and how you move through the room. Keep your usual bike and riding essentials in mind.</p></div><span class="process-mark">⌖</span></li>
+          <li><span class="process-number">02</span><div><p class="eyebrow">Make it fit your routine</p><h2>Pick your setup</h2><p>Consider how often you ride and what you want to store together. Your best setup is the one that makes it natural to put things away and easy to get ready again.</p></div><span class="process-mark">↗</span></li>
+          <li><span class="process-number">03</span><div><p class="eyebrow">Give everything a place</p><h2>Settle in and ride</h2><p>Make Bikebox part of your home routine: park your bike, return your everyday gear to its spot, and get ready for the next ride with less fuss.</p></div><span class="process-mark">✳</span></li>
+        </ol>
+        <div class="faq-block"><p class="eyebrow">A few useful reminders</p><h2>Before you <span>begin.</span></h2><div class="faq-grid"><article><h3>What should I measure?</h3><p>Check the floor space and the route your bike takes into the room, including narrow doorways and tight turns.</p></article><article><h3>What belongs nearby?</h3><p>Think about the items you reach for before a ride, such as a helmet, lights, lock, or pump.</p></article><article><h3>Where should I place it?</h3><p>Choose a spot that is convenient to reach and does not block doors, walkways, or shared access.</p></article></div></div>
+        <aside class="page-callout"><p class="eyebrow">Make everyday storage feel easy</p><h2>Start with a space<br />that works for <span>you.</span></h2><a class="button button-dark" href="why-bikebox.html">Why Bikebox <span aria-hidden="true">↗</span></a></aside>
+      </section>
+    </main>
+    <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">b.</span> bikebox</a><p>Good gear deserves a good home.</p><span>© <span id="year"></span> Bikebox. Keep on rolling.</span><a href="#top" class="back-top">Back to top ↑</a></footer>
+  </body>
+</html>

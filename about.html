@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f3ed" />
+    <meta name="description" content="The idea and values behind Bikebox." />
+    <title>About Bikebox</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-authenticated="false">
+    <header class="site-header" id="top">
+      <a class="brand" href="index.html" aria-label="Bikebox home"><span class="brand-mark" aria-hidden="true">b.</span> bikebox</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <div class="nav-primary-links"><a href="why-bikebox.html">Why Bikebox</a><a href="how-it-works.html">How it works</a><a href="about.html" aria-current="page">About</a></div>
+        <div class="nav-actions nav-guest" aria-label="Account"><button class="icon-button search-toggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="site-search" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.5 15.5 4.2 4.2"/></svg></button><a class="signup-link" href="index.html#get-started">Login/Signup</a></div>
+        <div class="nav-actions nav-member" aria-label="Your account"><button class="icon-button search-toggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="site-search" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.5 15.5 4.2 4.2"/></svg></button><button class="icon-button notification-button" type="button" aria-label="Notifications" title="Notifications"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span class="notification-dot" aria-hidden="true"></span></button><button class="icon-button profile-button" type="button" aria-label="Profile" title="Profile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-3.5 3-5.5 7-5.5s6.5 2 7 5.5"/></svg></button></div>
+      </nav>
+      <form class="site-search" id="site-search" role="search" hidden><label class="visually-hidden" for="site-search-input">Search Bikebox pages</label><input id="site-search-input" name="q" type="search" placeholder="Search Bikebox pages" autocomplete="off"/><button type="submit" aria-label="Submit search">Search</button><p class="search-message" aria-live="polite"></p></form>
+    </header>
+    <main>
+      <section class="page-hero page-hero-about"><p class="eyebrow">A little more room for living</p><h1>About <span>Bikebox.</span></h1><p>Thoughtful bike storage, built around the everyday moments that make riding part of life.</p></section>
+      <section class="page-content section-pad">
+        <div class="page-intro"><p class="eyebrow">The idea started at home</p><h2>Make the ride<br />fit the <span>room.</span></h2><p>Bikes take us across town, out into the fresh air, and back to the people and places we love. At home, though, they can be awkward to store. Bikebox begins with a simple question: how can the place we keep a bike feel as considered as the ride itself?</p></div>
+        <div class="about-story"><div class="story-emblem">b<span>.</span></div><div><p class="eyebrow">Our point of view</p><h2>Useful can feel<br /><span>welcoming.</span></h2><p>We believe practical things deserve thoughtful design. Bikebox is an ongoing exploration of storage that respects both the bike and the home around it: clear purpose, considered details, and a place for the gear that goes along for the ride.</p><p>We want the everyday routine to feel lighter. Put things away without a fuss, find them when it is time to go, and keep more of your space feeling like your own.</p></div></div>
+        <div class="values-grid"><article><span>01</span><h3>Designed for daily life</h3><p>Start with the routines people already have, then make the small parts of them work better.</p></article><article><span>02</span><h3>Keep it considered</h3><p>Simple forms, clear purpose, and details that feel at home in the places people live.</p></article><article><span>03</span><h3>Make room to ride</h3><p>Good storage should support the things you love doing, not get in the way of them.</p></article></div>
+        <aside class="page-callout"><p class="eyebrow">Your next ride starts at home</p><h2>Make room for<br />the <span>ride.</span></h2><a class="button button-dark" href="how-it-works.html">Explore how it works <span aria-hidden="true">↗</span></a></aside>
+      </section>
+    </main>
+    <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">b.</span> bikebox</a><p>Good gear deserves a good home.</p><span>© <span id="year"></span> Bikebox. Keep on rolling.</span><a href="#top" class="back-top">Back to top ↑</a></footer>
+  </body>
+</html>

@@ -12,16 +12,41 @@
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
-  <body>
+  <body data-authenticated="false">
     <header class="site-header">
       <a class="brand" href="#home" aria-label="Bikebox home"><span class="brand-mark" aria-hidden="true">b.</span> bikebox</a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span></button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a href="#why">Why Bikebox</a>
-        <a href="#how">How it works</a>
-        <a href="#stories">Stories</a>
-        <a class="nav-cta" href="#get-started">Find your box <span aria-hidden="true">↗</span></a>
+        <div class="nav-primary-links">
+          <a href="why-bikebox.html">Why Bikebox</a>
+          <a href="how-it-works.html">How it works</a>
+          <a href="about.html">About</a>
+        </div>
+        <div class="nav-actions nav-guest" aria-label="Account">
+          <button class="icon-button search-toggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="site-search" title="Search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.5 15.5 4.2 4.2"/></svg>
+          </button>
+          <a class="signup-link" href="#get-started">Login/Signup</a>
+        </div>
+        <div class="nav-actions nav-member" aria-label="Your account">
+          <button class="icon-button search-toggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="site-search" title="Search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.5 15.5 4.2 4.2"/></svg>
+          </button>
+          <button class="icon-button notification-button" type="button" aria-label="Notifications" title="Notifications">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4" /></svg>
+            <span class="notification-dot" aria-hidden="true"></span>
+          </button>
+          <button class="icon-button profile-button" type="button" aria-label="Profile" title="Profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-3.5 3-5.5 7-5.5s6.5 2 7 5.5" /></svg>
+          </button>
+        </div>
       </nav>
+      <form class="site-search" id="site-search" role="search" hidden>
+        <label class="visually-hidden" for="site-search-input">Search Bikebox pages</label>
+        <input id="site-search-input" name="q" type="search" placeholder="Search Bikebox pages" autocomplete="off" />
+        <button type="submit" aria-label="Submit search">Search</button>
+        <p class="search-message" aria-live="polite"></p>
+      </form>
     </header>
 
     <main>
@@ -32,7 +57,7 @@
           <p class="hero-description">Your bike takes you places. Give it a safe, simple place to land when you get home.</p>
           <div class="hero-actions">
             <a class="button button-dark" href="#get-started">Find your Bikebox <span aria-hidden="true">↗</span></a>
-            <a class="text-link" href="#how">See how it works <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="how-it-works.html">See how it works <span aria-hidden="true">↓</span></a>
           </div>
           <div class="hero-note"><div class="avatar-stack" aria-hidden="true"><i>J</i><i>M</i><i>A</i></div><span>Loved by riders in 40+ cities</span></div>
         </div>
@@ -48,26 +73,22 @@
           <div class="art-label label-bottom">OUT THE DOOR.<br />INTO YOUR DAY.</div>
           <div class="sparkle sparkle-one">✳</div><div class="sparkle sparkle-two">✳</div>
         </div>
-        <a class="scroll-cue" href="#why"><span></span> Scroll to explore</a>
+        <a class="scroll-cue" href="why-bikebox.html"><span></span> Why Bikebox</a>
       </section>
 
-      <section class="intro section-pad" id="why">
-        <p class="eyebrow">Less clutter. More cycling.</p>
-        <div class="intro-row"><h2>Home should feel<br />like <span>home.</span></h2><p class="intro-text">We make thoughtful bike storage that keeps your gear protected and your hallway yours. A little more order for the everyday ride.</p></div>
-        <div class="benefits">
-          <article class="benefit-card"><span class="benefit-number">01 / SAFE</span><div class="benefit-icon">⌑</div><h3>Peace of mind</h3><p>A dedicated, lockable spot for the thing that gets you everywhere.</p></article>
-          <article class="benefit-card"><span class="benefit-number">02 / SIMPLE</span><div class="benefit-icon">↗</div><h3>In and out</h3><p>Easy access for early starts, late rides, and everything between.</p></article>
-          <article class="benefit-card"><span class="benefit-number">03 / THOUGHTFUL</span><div class="benefit-icon">◌</div><h3>Made to fit life</h3><p>Clean lines and considered details that belong in your space.</p></article>
+      <section class="home-links section-pad" aria-labelledby="discover-title">
+        <p class="eyebrow">Get to know Bikebox</p>
+        <h2 id="discover-title">A little more room<br />for your <span>ride.</span></h2>
+        <div class="home-link-grid">
+          <a class="home-link-card" href="why-bikebox.html"><span>01 / THE IDEA</span><h3>Why Bikebox?</h3><p>Explore the small details that make bike storage feel easier at home.</p><b>See why <span aria-hidden="true">↗</span></b></a>
+          <a class="home-link-card" href="how-it-works.html"><span>02 / THE PROCESS</span><h3>How it works</h3><p>From choosing a space to making Bikebox part of your everyday routine.</p><b>See the steps <span aria-hidden="true">↗</span></b></a>
+          <a class="home-link-card" href="about.html"><span>03 / OUR STORY</span><h3>About Bikebox</h3><p>Learn about the idea behind a calmer, more welcoming place to keep a bike.</p><b>Meet Bikebox <span aria-hidden="true">↗</span></b></a>
         </div>
       </section>
-
-      <section class="how section-pad" id="how"><div class="how-image"><div class="image-sticker">GOOD<br />THINGS<br />ROLL.</div><div class="plant plant-left"></div><div class="plant plant-right"></div><div class="floor-line"></div><div class="little-box"><span>BB</span></div></div><div class="how-copy"><p class="eyebrow">Three steps. Back to riding.</p><h2>A spot for your<br />bike, <span>sorted.</span></h2><ol class="steps"><li><b>01</b><div><h3>Choose your space</h3><p>Tell us where your bike lives and what you ride.</p></div></li><li><b>02</b><div><h3>Make it yours</h3><p>Pick a Bikebox that fits your home and routine.</p></div></li><li><b>03</b><div><h3>Get out there</h3><p>Store with ease. Spend less time moving things around.</p></div></li></ol><a class="text-link" href="#get-started">Explore Bikebox <span aria-hidden="true">↗</span></a></div></section>
-
-      <section class="quote-section" id="stories"><div class="quote-mark">“</div><blockquote>My bike finally has a place to call home. And I finally have my hallway back.</blockquote><p>JAMIE R. <span>·</span> PORTLAND, OR</p><div class="quote-decoration">RIDE<br />OFTEN.</div></section>
 
       <section class="closing section-pad" id="get-started"><div><p class="eyebrow">Your next ride starts at home</p><h2>Ready to make<br />some <span>room?</span></h2></div><a class="button button-light" href="mailto:hello@bikebox.example?subject=Finding%20my%20Bikebox">Let's find your Bikebox <span aria-hidden="true">↗</span></a><div class="closing-sun"></div></section>
     </main>
 
-    <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">b.</span> bikebox</a><p>Good gear deserves a good home.</p><span>© <span id="year"></span> Bikebox. Keep on rolling.</span><a href="#home" class="back-top">Back to top ↑</a></footer>
+    <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">b.</span> bikebox</a><p>Good gear deserves a good home.</p><span>© <span id="year"></span> Bikebox. Keep on rolling.</span><a href="#home" class="back-top">Back to top ↑</a></footer>
   </body>
 </html>
